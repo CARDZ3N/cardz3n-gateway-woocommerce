@@ -2,9 +2,9 @@
 Contributors: jbenedetti, cardz3n
 Tags: payment gateway, credit card, ach, subscriptions, b2b
 Requires at least: 6.4
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.1.0
+Stable tag: 1.1.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -154,6 +154,8 @@ All PHP, JavaScript, CSS, and image assets bundled inside this plugin are first-
 == Changelog ==
 
 = 1.1.1 =
+Release date: January 7, 2027.
+
 * Fixed: the card payment method is now offered on every Checkout block page, even if "Native Block Checkout" is off. Before, those stores showed shoppers "There are no payment methods available". It is card payments only; ACH, Apple Pay, Google Pay and saved methods stay on the classic checkout.
 * Changed: with 3-D Secure set to Attempt, card payments on the Checkout block are taken without 3-D Secure (the order note says so), because 3-D Secure runs on the classic checkout only. With 3-D Secure set to Required, the payment method is not offered on Checkout block pages. The gateway settings page explains both cases and how to fix them.
 * Changed: 3-D Secure enrollment is described as taking about 4 to 7 business days, and commercial-card data is now named "Commercial Enhanced Data Program (CEDP)/Level 3" throughout the plugin text (the setting is named Level 3 / CEDP).
@@ -317,7 +319,7 @@ All PHP, JavaScript, CSS, and image assets bundled inside this plugin are first-
 == Upgrade Notice ==
 
 = 1.1.1 =
-Stores whose checkout page uses the Checkout block now always get the card payment method. With 3-D Secure on Attempt, those payments are taken without 3-D Secure; with Required, the method is not offered there.
+January 7, 2027. Stores whose checkout page uses the Checkout block now always get the card payment method. With 3-D Secure on Attempt, those payments are taken without 3-D Secure; with Required, the method is not offered there.
 
 = 1.1.0 =
 Test Mode now never uses live keys: a store in Test Mode with only live keys sees the gateway hidden until test keys are added. Adds card subscriptions and a native block checkout for new installs. Fixes the classic checkout and ACH.

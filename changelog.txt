@@ -1,6 +1,6 @@
 *** CARDZ3N for WooCommerce Changelog ***
 
-2026-11-27 - version 1.1.1
+2027-01-07 - version 1.1.1
 * Fix - The card payment method is now offered on every Checkout block page, even if "Native Block Checkout" is off. Before, those stores showed shoppers "There are no payment methods available". Card payments only.
 * Tweak - With 3-D Secure set to Attempt, card payments on the Checkout block are taken without 3-D Secure (the order note says so). With 3-D Secure set to Required, the payment method is not offered on Checkout block pages. The settings page explains both.
 * Tweak - 3-D Secure enrollment is described as taking about 4 to 7 business days. Commercial-card data is named "Commercial Enhanced Data Program (CEDP)/Level 3" throughout the plugin text (the setting is named Level 3 / CEDP).

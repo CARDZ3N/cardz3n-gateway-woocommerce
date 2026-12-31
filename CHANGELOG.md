@@ -3,7 +3,7 @@
 All notable changes to CARDZ3N for WooCommerce will be documented here.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and adheres to [Semantic Versioning](https://semver.org/).
 
-## [1.1.1] - unreleased (draft)
+## [1.1.1] - 2027-01-07
 
 ### Fixed
 - The native Cart & Checkout Blocks payment method (card only) is now offered on every Checkout block page, even with "Native Block Checkout" (`enable_experimental_blocks_checkout`) off, except while 3-D Secure is Required. Before, such stores (stores that saved the setting off before 1.1.0, stores with Subscriptions or Pre-Orders, stores with 3-D Secure on) showed "There are no payment methods available". The "classic-shortcode compatibility layer" claimed in 1.0.14 does not exist for the Checkout block (measured 2026-11-25, WooCommerce 11.2.1). The setting is kept: it still makes the method offered on a page whose Checkout block the plugin cannot detect, and it decides what is declared on a classic page.
