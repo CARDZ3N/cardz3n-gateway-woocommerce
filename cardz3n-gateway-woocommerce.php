@@ -8,7 +8,7 @@
  * Requires PHP: 7.4
  * Requires Plugins: woocommerce
  * WC requires at least: 8.0
- * WC tested up to: 11.2
+ * WC tested up to: 11.4
  * Author: CARDZ3N
  * Author URI: https://cardz3n.com
  * License: GPLv2 or later
