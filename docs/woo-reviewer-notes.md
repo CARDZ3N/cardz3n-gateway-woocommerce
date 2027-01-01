@@ -1,6 +1,6 @@
 # Notes for the Woo reviewer (paste into the testing-instructions box)
 
-CARDZ3N for WooCommerce 1.1.0 is a payment gateway for merchants of the CARDZ3N payment gateway. It needs a CARDZ3N merchant account to take payments.
+CARDZ3N for WooCommerce 1.1.1 is a payment gateway for merchants of the CARDZ3N payment gateway. It needs a CARDZ3N merchant account to take payments.
 
 **How to test (test mode, no real charges)**
 1. Install and activate WooCommerce, then this plugin.
@@ -9,7 +9,7 @@ CARDZ3N for WooCommerce 1.1.0 is a payment gateway for merchants of the CARDZ3N 
 4. Optional features, each off until switched on: ACH, saved methods, Subscriptions support (card payments), Level 3 (CEDP) data, 3-D Secure.
 
 **What was tested**
-- Automated stand-in coverage for Subscriptions: 27 end-to-end spec files in the repository (excluded from the plugin zip) cover sign-up, renewals, free trials, changing the payment method and failed renewals against a stand-in for the Subscriptions plugin and the gateway.
+- Automated stand-in coverage for Subscriptions: 29 end-to-end spec files in the repository (excluded from the plugin zip) cover sign-up, renewals, free trials, changing the payment method and failed renewals against a stand-in for the Subscriptions plugin and the gateway.
 - The developer's own test site (test mode): card payments, saved cards, Level 3 (CEDP) data switched on and off.
 - Tested by the developer on the developer's test site on Nov 9, 2026, from a mobile device, in Test Mode against a gateway test account: one Apple Pay and one Google Pay payment ($1.00 each) succeeded and the gateway recorded each with the correct digital wallet type.
 - [specific phone and browser: pending from Josh]
